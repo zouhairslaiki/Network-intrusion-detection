@@ -1,0 +1,23 @@
+fichier,classe,brut,invalides
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,BENIGN,97718,32
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDoS,128027,2
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,BENIGN,127537,245
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PortScan,158930,126
+Friday-WorkingHours-Morning.pcap_ISCX.csv,BENIGN,189067,112
+Friday-WorkingHours-Morning.pcap_ISCX.csv,Bot,1966,10
+Monday-WorkingHours.pcap_ISCX.csv,BENIGN,529918,437
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,BENIGN,288566,207
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Infiltration,36,0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,BENIGN,168186,135
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Web Attack ï¿½ Brute Force,1507,0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Web Attack ï¿½ Sql Injection,21,0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Web Attack ï¿½ XSS,652,0
+Tuesday-WorkingHours.pcap_ISCX.csv,BENIGN,432074,261
+Tuesday-WorkingHours.pcap_ISCX.csv,FTP-Patator,7938,3
+Tuesday-WorkingHours.pcap_ISCX.csv,SSH-Patator,5897,0
+Wednesday-workingHours.pcap_ISCX.csv,BENIGN,440031,348
+Wednesday-workingHours.pcap_ISCX.csv,DoS GoldenEye,10293,0
+Wednesday-workingHours.pcap_ISCX.csv,DoS Hulk,231073,949
+Wednesday-workingHours.pcap_ISCX.csv,DoS Slowhttptest,5499,0
+Wednesday-workingHours.pcap_ISCX.csv,DoS slowloris,5796,0
+Wednesday-workingHours.pcap_ISCX.csv,Heartbleed,11,0

@@ -1,0 +1,10 @@
+{
+  "binaire": {
+    "modèle": "XGBoost",
+    "index": 2
+  },
+  "multiclasse": {
+    "modèle": "XGBoost",
+    "index": 2
+  }
+}
